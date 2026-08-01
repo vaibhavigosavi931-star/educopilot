@@ -35,7 +35,7 @@ const features = [
 
 export default function Features() {
   return (
-    <section className="bg-gradient-to-b from-slate-50 to-blue-50 py-20">
+    <section id="features" className="bg-gradient-to-b from-slate-50 to-blue-50 py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center rounded-full border border-blue-200 bg-blue-100 px-4 py-1 text-sm font-medium text-blue-700">

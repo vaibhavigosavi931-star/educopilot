@@ -98,7 +98,7 @@ const AIChatPreview = () => {
                   <div className="space-y-2 rounded-3xl bg-slate-800/90 p-4 shadow-sm shadow-blue-500/10">
                     <p className="text-sm font-semibold text-sky-300">EduCopilot AI</p>
                     <p className="text-base leading-7 text-slate-200">
-                      Absolutely! Here's a clean implementation with time complexity O(log n).
+                      Absolutely! Here&apos;s a clean implementation with time complexity O(log n).
                     </p>
                   </div>
                 </div>

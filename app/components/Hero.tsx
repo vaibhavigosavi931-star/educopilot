@@ -1,6 +1,6 @@
 const Hero = () => {
   return (
-    <section className="bg-slate-950 text-slate-100 py-16 px-6 md:px-12">
+    <section id="home" className="bg-slate-950 text-slate-100 py-16 px-6 md:px-12">
       <div className="mx-auto max-w-7xl grid gap-12 lg:grid-cols-[1.3fr_0.9fr] items-center">
         <div className="space-y-8">
           <span className="inline-flex items-center rounded-full bg-slate-800 px-4 py-2 text-sm font-semibold text-cyan-300 ring-1 ring-cyan-500/20">

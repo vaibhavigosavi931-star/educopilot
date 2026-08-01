@@ -12,10 +12,10 @@ export default function Navbar() {
   };
 
   const navLinks = [
-    { name: 'Home', href: '/' },
-    { name: 'Features', href: '#features' },
-    { name: 'Roadmap', href: '#roadmap' },
-    { name: 'AI Chat', href: '/chat' },
+    { name: 'Home', href: '/#home' },
+    { name: 'Features', href: '/#features' },
+    { name: 'Roadmap', href: '/#roadmap' },
+    { name: 'AI Chat', href: '/ai-chat' },
     { name: 'Dashboard', href: '/dashboard' },
   ];
 
@@ -53,7 +53,7 @@ export default function Navbar() {
               Login
             </Link>
             <Link
-              href="/signup"
+              href="/register"
               className="px-6 py-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-medium rounded-lg hover:shadow-lg transition-shadow"
             >
               Get Started
@@ -93,7 +93,7 @@ export default function Navbar() {
                   Login
                 </Link>
                 <Link
-                  href="/signup"
+                  href="/register"
                   className="px-4 py-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-medium rounded-lg text-center hover:shadow-lg transition-shadow"
                   onClick={() => setIsOpen(false)}
                 >

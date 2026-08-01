@@ -68,7 +68,7 @@ export default function Pricing() {
                         Choose Your Learning Plan
                     </h2>
                     <p className="mt-4 text-lg leading-8 text-slate-300">
-                        Start for free and upgrade whenever you're ready.
+                        Start for free and upgrade whenever you&apos;re ready.
                     </p>
                 </motion.div>
 

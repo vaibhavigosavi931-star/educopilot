@@ -35,7 +35,7 @@ const roadmaps = [
 
 export default function RoadmapPreview() {
   return (
-    <section className="mx-auto max-w-6xl px-4 py-16 text-slate-900">
+    <section id="roadmap" className="mx-auto max-w-6xl px-4 py-16 text-slate-900">
       <div className="mb-10 rounded-3xl border border-slate-200 bg-white/90 p-8 shadow-xl shadow-slate-200/80 backdrop-blur-xl">
         <div className="max-w-2xl space-y-4">
           <p className="text-sm font-semibold uppercase tracking-[0.24em] text-sky-600">Learning Roadmaps</p>
